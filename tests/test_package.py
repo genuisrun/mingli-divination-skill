@@ -55,6 +55,14 @@ def test_metadata_and_links(unpacked):
                 assert dest.is_relative_to(unpacked.resolve()) and dest.is_file()
 
 
+def test_package_license_matches_repository(unpacked):
+    header = yaml.safe_load((unpacked / "SKILL.md").read_text(encoding="utf-8").split("---", 2)[1])
+    assert header["license"] == "MIT"
+    notice = (ROOT / "LICENSE").read_text(encoding="utf-8")
+    assert notice.startswith("MIT License\n")
+    assert (unpacked / "LICENSE").read_text(encoding="utf-8") == notice
+
+
 def test_packaged_inventory(unpacked):
     cmd = execute(unpacked, "--list", minimal=True)
     assert cmd.returncode == 0 and cmd.stderr == b""

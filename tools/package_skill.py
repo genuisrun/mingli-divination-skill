@@ -12,7 +12,7 @@ ARCHIVE = ROOT / "packages" / (NAME + ".skill")
 
 # 明确收录范围，用户的试算文件、环境、训练结果不会因处于同一目录而入包。
 FILES = {
-    "SKILL.md", "agents/openai.yaml", "references/inputs.md", "requirements.txt", "scripts/divine.py",
+    "LICENSE", "SKILL.md", "agents/openai.yaml", "references/inputs.md", "requirements.txt", "scripts/divine.py",
     *("scripts/lib/" + name + ".py" for name in (
         "__init__", "astro_pairs", "bridges", "catalog", "charts", "core", "infer",
         "meihua", "najia", "session", "validate", "voices", "ziwei",
@@ -32,6 +32,8 @@ def contents():
         if path.resolve() != path.absolute() or not path.is_file():
             raise ValueError(f"文件不存在或不是普通的包内路径 {rel}")
         files[f"{NAME}/{rel}"] = path.read_text(encoding="utf-8").encode("utf-8")
+    if files[f"{NAME}/LICENSE"] != (ROOT / "LICENSE").read_text(encoding="utf-8").encode("utf-8"):
+        raise ValueError("Skill 许可证与仓库根目录的许可证不一致")
     return files
 
 

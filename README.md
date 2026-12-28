@@ -2,7 +2,7 @@
 
 一个可以在 Codex 中直接调用的中文 Skill。用本地程序排盘、起卦或读牌，再从具体的爻位、干支、星体和牌面出发，用白话回答问题。
 
-[下载 .skill 安装包](packages/mingli-divination.skill) · [查看技能入口](skills/mingli-divination/SKILL.md) · [参数和算例](skills/mingli-divination/references/inputs.md)
+[下载 .skill 安装包](https://raw.githubusercontent.com/genuisrun/mingli-divination-skill/main/packages/mingli-divination.skill) · [查看技能入口](skills/mingli-divination/SKILL.md) · [参数和算例](skills/mingli-divination/references/inputs.md) · [MIT 许可证](LICENSE)
 
 > 用 `$mingli-divination` 帮我看合作。爻值从下到上是 778988，请对照周易和六爻纳甲。我们给第一版加功能之前，应该先谈清什么？
 
@@ -20,10 +20,11 @@
 
 ### 命令行
 
-需要 Python 3.10 或更高版本。从仓库根目录进入 Skill 后，可先用标准库试卦。
+需要 Python 3.10 或更高版本。克隆仓库后，可先用标准库试卦。已有源码时，直接从仓库根目录进入 `skills/mingli-divination`。
 
 ```sh
-cd skills/mingli-divination
+git clone https://github.com/genuisrun/mingli-divination-skill.git
+cd mingli-divination-skill/skills/mingli-divination
 python -B scripts/divine.py --list
 python -B scripts/divine.py --example hex
 python -B scripts/divine.py --example T --format json
@@ -86,3 +87,9 @@ python tools/package_skill.py --check
 - 修改技能源码后运行 `python tools/package_skill.py` 重新打包，再执行测试。安装包只收录运行文件，不包括实验答卷和训练程序。
 
 历算核对使用[香港天文台公历与农历对照表](https://www.hko.gov.hk/sc/gts/time/conversion.htm)、[美国海军天文台季节时刻](https://aa.usno.navy.mil/data/Earth_Seasons)及[瑞士星历表](https://www.astro.com/swisseph/ae/2000/ae_2000.htm)。取法和传统文本来源见[基础索引](skills/mingli-divination/assets/sources.json)、[补充索引](skills/mingli-divination/assets/extra_sources.json)与各专题规则卡。白话解读是现代释义。
+
+## 开源许可
+
+本项目的原创代码、文档、规则卡、合成样例和模型按 [MIT 许可证](LICENSE) 发布。允许使用、修改、商用和再分发。复制或分发本项目的全部或实质部分时，请保留版权声明和许可声明。独立安装的 Skill 目录也附有[许可证全文](skills/mingli-divination/LICENSE)。
+
+第三方依赖、星历数据和链接指向的文献沿用各自的许可与使用条款。提交问题或测试用例时请用虚构数据，避免在公开记录中留下真实生辰、地点或私人对话。
