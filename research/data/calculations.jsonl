@@ -1,0 +1,24 @@
+{"id":"P01","domain":"B","question":"五虎遁，甲年亥月干支。","format":"干支两字","answer":"乙亥"}
+{"id":"P02","domain":"B","question":"辛日钟表时间15时整的时柱。","format":"干支两字","answer":"丙申"}
+{"id":"P03","domain":"B","question":"以戊为日干，乙为哪一十神？","format":"两个汉字","answer":"正官"}
+{"id":"P04","domain":"B","question":"丁酉日所在旬的空亡（按地支顺序）。","format":"两个地支字","answer":"辰巳"}
+{"id":"P05","domain":"B","question":"按年干定男女顺逆，丙年男命生壬辰月，首运干支。","format":"干支两字","answer":"癸巳"}
+{"id":"P06","domain":"B","question":"钟表东八区无夏令时，东经114度，均时差按视减平为负11分钟，12:02的真太阳时。","format":"HH:MM","answer":"11:27"}
+{"id":"P07","domain":"A","question":"最短夹角，地心黄经60.25度和337.75度。","format":"十进制数，不带单位","answer":"82.5"}
+{"id":"P08","domain":"A","question":"热带黄经181.375度，在哪个星座？","format":"含座字","answer":"天秤座"}
+{"id":"P09","domain":"A","question":"整宫制以上升水瓶起一宫，狮子对应宫序。","format":"阿拉伯数字","answer":"7"}
+{"id":"P10","domain":"A","question":"按最短方向，从黄经0.8到359.4，有符号增量。","format":"小数，不带单位，负号为ASCII","answer":"-1.4"}
+{"id":"P11","domain":"A","question":"两点相隔123.5度，与最近主要相位0/60/90/120/180的偏差。","format":"只写非负数","answer":"3.5"}
+{"id":"P12","domain":"A","question":"UTC+5:45区，无夏令时，2024年3月1日00:20对应UTC。","format":"YYYY-MM-DD HH:MM","answer":"2024-02-29 18:35"}
+{"id":"P13","domain":"Y","question":"从下到上979786的本卦、之卦。","format":"两个文王卦序号用/相连","answer":"34/64"}
+{"id":"P14","domain":"Y","question":"从下到上689968的本卦、之卦。","format":"两个文王卦序号用/相连","answer":"62/3"}
+{"id":"P15","domain":"Y","question":"从下到上998679的本卦、之卦。","format":"两个文王卦序号用/相连","answer":"61/45"}
+{"id":"P16","domain":"Y","question":"本卦为随，之卦为晋，还原原记录。","format":"六位数字，从初到上","answer":"988796"}
+{"id":"P17","domain":"Y","question":"三枚公平钱正三反二，六爻独立，恰一动概率。","format":"最简分数","answer":"729/2048"}
+{"id":"P18","domain":"Y","question":"按考变占，自下而上669796主读哪卦第几爻，需要写的是用于解读的那卦。","format":"文王序号/爻序，均为数字","answer":"38/4"}
+{"id":"P19","domain":"T","question":"按RWS为0到21大牌编号，月亮。","format":"阿拉伯数字","answer":"18"}
+{"id":"P20","domain":"T","question":"从标准全副公平抽两张不放回，恰一张大牌的概率。","format":"最简分数","answer":"16/39"}
+{"id":"P21","domain":"T","question":"标准RWS全副78张，均匀取三张不放回，考虑顺序，正逆位不分。共多少结果？","format":"整数","answer":"456456"}
+{"id":"P22","domain":"T","question":"标准RWS取走三个花色的王后和两张大牌。剩下的宫廷牌数。","format":"整数","answer":"13"}
+{"id":"P23","domain":"T","question":"单副四种花色小牌中公平抽两张不放回，两张花色相同的概率。","format":"最简分数","answer":"13/55"}
+{"id":"P24","domain":"T","question":"只取RWS的22张大牌，不放回选两张，顺序不计，每张正逆位计入，共多少可能？","format":"整数","answer":"924"}

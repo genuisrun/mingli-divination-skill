@@ -1,0 +1,3 @@
+lunar-python==1.4.8
+skyfield==1.55
+skyfield-data==7.0.0

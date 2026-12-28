@@ -1,0 +1,4 @@
+interface:
+  display_name: "问象 · 命理与占卜"
+  short_description: "排八字、紫微与星盘，解卦或读塔罗，用白话说明依据和可行的一步"
+  default_prompt: "用 $mingli-divination 按初爻在前的 778988，结合周易和六爻纳甲，看看这次合作该先谈清什么。"

@@ -1,0 +1,133 @@
+{
+  "B": {
+    "school": "B",
+    "topic": "综合",
+    "inputs": {
+      "iso": "1999-09-24T09:36+08:00",
+      "longitude": 118.8,
+      "gender": "女",
+      "as_of": "2027-03-18T10:00+08:00"
+    }
+  },
+  "Z": {
+    "school": "Z",
+    "topic": "事业",
+    "inputs": {
+      "year": 1998,
+      "month": 6,
+      "day": 15,
+      "hour": 9
+    }
+  },
+  "A": {
+    "school": "A",
+    "topic": "学业",
+    "inputs": {
+      "iso": "2000-01-01T12:00Z",
+      "lat": 51.48,
+      "lon": 0
+    }
+  },
+  "synastry": {
+    "school": "A",
+    "topic": "感情",
+    "inputs": {
+      "mode": "synastry",
+      "base": {
+        "iso": "1991-11-02T08:40+08:00",
+        "lat": 31.2,
+        "lon": 121.5
+      },
+      "other": {
+        "iso": "1993-04-10T10:15+09:00",
+        "lat": 35.7,
+        "lon": 139.7
+      },
+      "orb": 3
+    }
+  },
+  "transit": {
+    "school": "A",
+    "topic": "事业",
+    "inputs": {
+      "mode": "transit",
+      "base": {
+        "iso": "1990-07-14T13:05+08:00",
+        "lat": 31.2,
+        "lon": 121.5
+      },
+      "other": "2027-03-15T06:40Z",
+      "orb": 2
+    }
+  },
+  "Y": {
+    "school": "Y",
+    "topic": "合作",
+    "inputs": {
+      "seq": "778988"
+    }
+  },
+  "N": {
+    "school": "N",
+    "topic": "合作",
+    "inputs": {
+      "seq": "778988",
+      "day_gz": "甲辰",
+      "month_zhi": "寅"
+    }
+  },
+  "M": {
+    "school": "M",
+    "topic": "创作",
+    "inputs": {
+      "a": 8,
+      "b": 15
+    }
+  },
+  "calendar": {
+    "school": "M",
+    "topic": "家庭",
+    "inputs": {
+      "year_zhi": "辰",
+      "month": 12,
+      "day": 17,
+      "hour_zhi": "申"
+    }
+  },
+  "T": {
+    "school": "T",
+    "topic": "感情",
+    "inputs": {
+      "cards": [
+        "星币六正位",
+        "圣杯二逆位",
+        "节制正位"
+      ],
+      "positions": [
+        "投入",
+        "回应",
+        "商量的空间"
+      ]
+    }
+  },
+  "birth": {
+    "kind": "birth",
+    "topic": "学业",
+    "iso": "2024-02-07T11:20+08:00"
+  },
+  "hex": {
+    "kind": "hex",
+    "topic": "合作",
+    "numbers": [
+      8,
+      15
+    ]
+  },
+  "review": {
+    "school": "T",
+    "review": "抽到太阳牌就能证明我一定会被录取。"
+  },
+  "card": {
+    "card": "Y08"
+  }
+}
